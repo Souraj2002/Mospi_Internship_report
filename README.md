@@ -518,7 +518,7 @@ This research was conducted as part of an internship project analyzing household
 
 **Word Count:** ~5,800 words  
 **Date:** August 2025  
-**Author:** Avisikta Das  
+**Author:** Souraj Chakraborty  
 **Institution:** NSO RO MALDA
 
 ---
@@ -526,7 +526,7 @@ This research was conducted as part of an internship project analyzing household
 ## Contact Information
 
 For queries regarding this research or access to supplementary analysis:
-- Email: avisikta.bhu.stats26@gmail.com
+- Email: souraj.bhu.stats26@gmail.com
 
 ---
 
